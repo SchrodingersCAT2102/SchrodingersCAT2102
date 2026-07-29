@@ -114,8 +114,8 @@ Features
 
 ## Connect With Me
 
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: YOUR_LINKEDIN_PROFILE
+- GitHub: https://github.com/SchrodingersCAT2102
+- LinkedIn: https://www.linkedin.com/in/piyush-priyaranjan-130a46325/
 
 ---
 
