@@ -1,183 +1,122 @@
-# Hi there 👋, I'm Piyush Priyaranjan
+# Hi, I'm Piyush Priyaranjan 👋
 
 ### Electronics & Telecommunication Engineering Student
-### Aspiring RTL & VLSI Design Engineer
+### Aspiring RTL Design & VLSI Engineer
+
+I am passionate about **Digital Design**, **Computer Architecture**, and **RTL Design** using **Verilog HDL**. I enjoy designing hardware from the ground up and verifying every module before integrating them into complete processor architectures.
+
+Currently, I am developing a **32-bit RISC-V (RV32I) Processor** in Verilog as a modular RTL project while strengthening my fundamentals in digital design and computer architecture.
 
 ---
 
-## 🚀 About Me
+## About Me
 
-🎓 B.Tech in Electronics & Telecommunication Engineering
+- Electronics & Telecommunication Engineering
+- Interested in RTL Design and VLSI
+- Learning Computer Architecture through implementation
+- Strong interest in RISC-V Processor Design
+- Building an industry-oriented RTL portfolio
 
-💻 Passionate about RTL Design, VLSI Design, FPGA Development, Computer Architecture, Functional Verification, and RISC-V Processor Design.
+---
 
-🌱 **Currently Learning**
+## Currently Working On
 
-- Verilog HDL
-- SystemVerilog
-- Computer Architecture
+- 32-bit RV32I RISC-V Processor
+- RTL Design using Verilog HDL
 - Digital Design
-- FPGA Design
-- Functional Verification
-- RISC-V Processor Design
-
-🎯 **Career Goal**
-
-To become an RTL/VLSI Design Engineer specializing in RTL Design, ASIC/FPGA Development, Computer Architecture, and Functional Verification.
+- Computer Architecture
+- FPGA Development using AMD Vivado
 
 ---
 
-# 🛠️ Skills
+## Skills
 
-### RTL Design
+### Hardware Description Languages
+
 - Verilog HDL
-- RTL Design
-- Digital Electronics
-- Computer Architecture
-- FPGA Design
-- RISC-V Architecture
 
-### Verification
-- Self-Checking Testbenches
-- Directed Verification
-- Randomized Verification
-- Functional Verification
-- Golden Reference Models
+### Digital Design
+
+- Combinational Logic
+- Sequential Logic
+- FSM Design
+- Register Transfer Level (RTL)
+- Processor Datapath Design
+
+### Computer Architecture
+
+- RISC-V ISA
+- Immediate Generation
+- Register File Design
+- ALU Design
 
 ### Tools
-- AMD Xilinx Vivado
-- LTspice
-- Git & GitHub
-- Linux
+
+- AMD Vivado
+- Git
+- GitHub
 
 ---
 
-# 📂 Featured Projects
+## Featured Projects
 
-## 🔹 32-bit RISC-V CPU (RV32I) *(In Progress)*
+### 32-bit RV32I RISC-V Processor
 
-A modular implementation of a 32-bit RISC-V processor in Verilog HDL with an emphasis on reusable RTL, self-checking verification, and comprehensive documentation.
+A modular implementation of a 32-bit RISC-V processor developed from scratch.
 
-### Current Progress
+Completed Modules
 
-- ✅ Register File
-- ✅ Arithmetic Logic Unit (ALU)
-- ⏳ Immediate Generator
-- ⏳ Program Counter
-- ⏳ ALU Control
-- ⏳ Main Control Unit
-- ⏳ Branch Comparator
-- ⏳ Instruction Memory
-- ⏳ Data Memory
-- ⏳ Hazard Detection Unit
-- ⏳ Forwarding Unit
-- ⏳ Pipeline Registers
-- ⏳ Top-Level CPU Integration
+- Register File
+- Arithmetic Logic Unit (ALU)
+- Immediate Generator
 
-### Highlights
+Current Progress
 
-- Parameterized RTL Modules
-- Self-Checking Verification Environment
-- Golden Reference Models
-- Directed & Randomized Verification
-- Functional Waveform Verification
-- Comprehensive Documentation
-- Modular Project Structure
-
-🔗 Repository
-
-https://github.com/SchrodingersCAT2102/riscv-cpu-verilog
+- RTL Design
+- Self-checking Verification
+- Directed Testbench Development
 
 ---
 
-## 🔹 Parameterized Synchronous FIFO
+### UART Transmitter
 
-A parameterized synchronous FIFO implemented in Verilog HDL with a comprehensive self-checking verification environment.
-
-### Features
-
-- Parameterized Depth & Width
-- Circular Buffer Architecture
-- Occupancy Counter
-- Full & Empty Detection
-- Overflow Protection
-- Underflow Protection
-- Simultaneous Read & Write
-- Self-Checking Verification
-
-🔗 Repository
-
-https://github.com/SchrodingersCAT2102/fifo-verilog
-
----
-
-## 🔹 UART Transmitter
-
-Parameterized UART Transmitter implemented in Verilog HDL.
-
-### Features
+Features
 
 - Configurable Baud Rate
-- Optional Parity
-- FSM-Based Design
-- Parameterized Architecture
-- Functional Verification
-
-🔗 Repository
-
-https://github.com/SchrodingersCAT2102/uart-tx-verilog
+- Parameterized Clock Frequency
+- Optional Parity Support
+- FSM-Based Architecture
+- Self-checking Testbench
 
 ---
 
-## 🔹 UART Receiver
+## Learning Roadmap
 
-Parameterized UART Receiver implemented in Verilog HDL.
-
-### Features
-
-- Parity Error Detection
-- Frame Error Detection
-- FSM-Based Design
-- Parameterized Architecture
-- Functional Verification
-
-🔗 Repository
-
-https://github.com/SchrodingersCAT2102/uart-rx-verilog
-
----
-
-# 📚 Currently Working On
-
-- Immediate Generator (RV32I)
-- SPI Master Controller
-- I²C Master Controller
-- APB Protocol
-- Asynchronous FIFO
-- 32-bit RISC-V CPU
+- RTL Design
+- Computer Architecture
+- Verilog HDL
 - SystemVerilog
-- UVM (Upcoming)
+- Static Timing Analysis
+- FPGA Prototyping
+- ASIC Design Flow
+- Physical Design
+- Design Verification
 
 ---
 
-# 📈 GitHub Stats
+## GitHub Statistics
 
-<!-- GitHub Readme Stats -->
-<!-- Top Languages -->
-<!-- Contribution Graph -->
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
 
----
-
-# 📫 Connect With Me
-
-### GitHub
-
-https://github.com/SchrodingersCAT2102
-
-### LinkedIn
-
-https://www.linkedin.com/in/piyush-priyaranjan-130a46325/
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact)
 
 ---
 
-> *"Building digital systems one module at a time."* 🚀
+## Connect With Me
+
+- GitHub: https://github.com/YOUR_USERNAME
+- LinkedIn: YOUR_LINKEDIN_PROFILE
+
+---
+
+> "Learning RTL by building complete hardware systems one module at a time."
