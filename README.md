@@ -1,122 +1,60 @@
 # Hi, I'm Piyush Priyaranjan 👋
+**Electronics & Telecommunication Engineering Student | Aspiring RTL Design & VLSI Engineer**
 
-### Electronics & Telecommunication Engineering Student
-### Aspiring RTL Design & VLSI Engineer
+I am passionate about Digital Design, Computer Architecture, and RTL Design using Verilog HDL. I enjoy designing hardware from the ground up—from low-level microprocessor bus interfacing to modular RISC-V datapaths—and verifying every block before integrating them into complete systems.
 
-I am passionate about **Digital Design**, **Computer Architecture**, and **RTL Design** using **Verilog HDL**. I enjoy designing hardware from the ground up and verifying every module before integrating them into complete processor architectures.
-
-Currently, I am developing a **32-bit RISC-V (RV32I) Processor** in Verilog as a modular RTL project while strengthening my fundamentals in digital design and computer architecture.
+Currently, I am developing a **32-bit RISC-V (RV32I) Processor** in Verilog as a modular RTL project while strengthening my fundamentals in digital design, microprocessor architecture, and hardware verification.
 
 ---
 
 ## About Me
-
-- Electronics & Telecommunication Engineering
-- Interested in RTL Design and VLSI
-- Learning Computer Architecture through implementation
-- Strong interest in RISC-V Processor Design
-- Building an industry-oriented RTL portfolio
+* 🎓 Electronics & Telecommunication Engineering Undergraduate
+* 💻 Passionate about RTL Design, VLSI, and Computer Architecture
+* ⚙️ Learning processor design through hands-on hardware implementation and simulation
+* 🚀 Building an industry-oriented RTL & Embedded Systems portfolio
 
 ---
 
 ## Currently Working On
-
-- 32-bit RV32I RISC-V Processor
-- RTL Design using Verilog HDL
-- Digital Design
-- Computer Architecture
-- FPGA Development using AMD Vivado
+* **32-bit RV32I RISC-V Processor** — Modular RTL implementation & self-checking testbenches
+* **RTL Design & Verification** using Verilog HDL
+* **Computer Architecture & Microprocessor Interfacing**
+* **FPGA Prototyping** using AMD Vivado
 
 ---
 
-## Skills
+## Technical Skills
 
-### Hardware Description Languages
+### Hardware Description & Low-Level Languages
+* **Verilog HDL**
+* **x86 16-bit Assembly (NASM)**
+* **Embedded C / C++**
 
-- Verilog HDL
+### Digital Design & Computer Architecture
+* Combinational & Sequential Logic Design
+* Finite State Machine (FSM) Design
+* Register Transfer Level (RTL) & Processor Datapath Design
+* RISC-V ISA (RV32I), ALU, Register File & Immediate Generation
+* Intel 8086 Microprocessor Architecture, Address Demultiplexing & Memory/I/O Decoding
 
-### Digital Design
-
-- Combinational Logic
-- Sequential Logic
-- FSM Design
-- Register Transfer Level (RTL)
-- Processor Datapath Design
-
-### Computer Architecture
-
-- RISC-V ISA
-- Immediate Generation
-- Register File Design
-- ALU Design
-
-### Tools
-
-- AMD Vivado
-- Git
-- GitHub
+### Tools & Simulation Platforms
+* **EDA & Simulation:** AMD Vivado, Proteus VSM, NASM
+* **Version Control:** Git, GitHub
 
 ---
 
 ## Featured Projects
 
-### 32-bit RV32I RISC-V Processor
-
+### 1. [32-bit RV32I RISC-V Processor](https://github.com/SchrodingersCAT2102)
 A modular implementation of a 32-bit RISC-V processor developed from scratch.
+* **Completed Modules:** Register File, Arithmetic Logic Unit (ALU), Immediate Generator
+* **Current Progress:** Datapath integration, self-checking verification, and directed testbench development
 
-Completed Modules
+### 2. [8086 & Arduino-Based Electronic Voting Machine (EVM)](https://github.com/SchrodingersCAT2102/8086-electronic-voting-machine)
+A full-system microprocessor & microcontroller co-simulation built in **Proteus VSM** and programmed in **16-bit x86 Assembly (NASM)**.
+* **Core Hardware:** Intel `8086` (Minimum Mode), `74LS373` address latch, `8255A` PPI, `74LS193` hardware vote counters, and `ATmega328P` (Arduino) + `16x2` LCD console
+* **Key Engineering Highlights:** Resolved 16-bit odd/even data bus mismatches by mapping `8255A` registers to even I/O ports (`00H–06H`), implemented real-time winner/tie detection, and built a live internal RAM audit trail (`0000:2050H–2055H`)
 
-- Register File
-- Arithmetic Logic Unit (ALU)
-- Immediate Generator
-
-Current Progress
-
-- RTL Design
-- Self-checking Verification
-- Directed Testbench Development
-
----
-
-### UART Transmitter
-
-Features
-
-- Configurable Baud Rate
-- Parameterized Clock Frequency
-- Optional Parity Support
-- FSM-Based Architecture
-- Self-checking Testbench
-
----
-
-## Learning Roadmap
-
-- RTL Design
-- Computer Architecture
-- Verilog HDL
-- SystemVerilog
-- Static Timing Analysis
-- FPGA Prototyping
-- ASIC Design Flow
-- Physical Design
-- Design Verification
-
----
-
-## GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact)
-
----
-
-## Connect With Me
-
-- GitHub: https://github.com/SchrodingersCAT2102
-- LinkedIn: https://www.linkedin.com/in/piyush-priyaranjan-130a46325/
-
----
-
-> "Learning RTL by building complete hardware systems one module at a time."
+### 3. [UART Transmitter](https://github.com/SchrodingersCAT2102)
+A parameterized serial communication transmitter module written in Verilog HDL.
+* **Features
